@@ -4,6 +4,8 @@ I'm a developer and student from Brazil ![Brazil](https://raw.githubusercontent.
 
 I spend most of my time building things, exploring new ideas, and learning how software works. I enjoy taking random ideas that cross my mind and turning them into actual projects. If something sparks my curiosity, I'll probably try to build it.
 
+you can find more of me [here](https://ivuia.github.io/)
+
 # Lore
 I first started coding in 2021, as a self-taught kid. Back then, I used to make "optimization tools" for competitive players in games like Fortnite and Valorant, trying to improve latency and maximize 1% lows.
 It was kind of a slop back then, but it somehow worked and, more importantly, got me into coding. As time went on, I started exploring new things, taking on bigger projects, and learning a lot along the way.
