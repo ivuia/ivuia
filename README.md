@@ -2,7 +2,7 @@
 
 I'm a developer and student from Brazil ![Brazil](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/16/country-4x3/br.png "Brazil")
 
-I spend most of my time building things, exploring new ideas, and learning how software works. I enjoy taking random ideas that cross my mind and turning them into actual projects. If something sparks my curiosity, I'll probably try to build it. you can find more of me [here](https://ivuia.github.io/)
+I spend most of my time building things, exploring new ideas, and learning how software works. I enjoy taking random ideas that cross my mind and turning them into actual projects. If something sparks my curiosity, I'll probably try to build it. You can find more of me [here](https://ivuia.github.io/)
 
 # Lore
 I first started coding in 2021, as a self-taught kid. Back then, I used to make "optimization tools" for competitive players in games like Fortnite and Valorant, trying to improve latency and maximize 1% lows.
