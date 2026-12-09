@@ -13,7 +13,7 @@ My passion is building projects for the community, making things easier and more
 ## What I'm Working On ☕
 
 - **[Remilia](https://github.com/blazerTweaks/Remilia).** A privacy-focused browser based on LibreWolf. I'm exploring browser internals, custom builds, privacy protections, and creating an experience of my own.
-- **[osu! Key Overlay](https://github.com/ivuia/key-overlay).** A fully customizable key overlay for osu, using [tosu](https://github.com/tosuapp/tosu). [`v1.0.1`](https://github.com/ivuia/key-overlay/releases/tag/v1.0.1)
+- **[osu! Key Overlay](https://github.com/ivuia/key-overlay).** A fully customizable key overlay for [osu](https://github.com/ppy/osu), using [tosu](https://github.com/tosuapp/tosu). [`v1.0.1`](https://github.com/ivuia/key-overlay/releases/tag/v1.0.1)
 - **Personal experiments & research.** Various side projects, experiments, and ideas that I enjoy bringing to life.
 
 Many of my projects are still unpublished. I don't necessarily build things because they need to exist, sometimes I just want to understand whether I can make them work.
