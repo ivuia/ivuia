@@ -8,7 +8,7 @@ I spend most of my time building things, exploring new ideas, and learning how s
 I first started coding in 2021, as a self-taught kid. Back then, I used to make "optimization tools" for competitive players in games like Fortnite and Valorant, trying to improve latency and maximize 1% lows.
 It was kind of a slop back then, but it somehow worked and, more importantly, got me into coding. As time went on, I started exploring new things, taking on bigger projects, and learning a lot along the way.
 
-My passion is building projects for the community, making things easier and more accessible for everyone, like [PT-BR Aidoku Sources](https://github.com/ivuia/aidoku-pt-br-sources), which brings more content to Brazilian Portuguese speakers. I'm also developing **OpenTweak**, an open documentation project, somewhat like a wiki, focused on system optimization, tweaks, and technical knowledge.
+My passion is building projects for the community, making things easier and more accessible for everyone, like [PT-BR Aidoku Sources](https://github.com/ivuia/aidoku-pt-br-sources), which brings more content to Brazilian Portuguese speakers.
 
 ## What I'm Working On ☕
 
