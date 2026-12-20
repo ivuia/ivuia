@@ -4,12 +4,6 @@ I'm a developer and student from Brazil ![Brazil](https://raw.githubusercontent.
 
 I spend most of my time building things, exploring new ideas, and learning how software works. I enjoy taking random ideas that cross my mind and turning them into actual projects. If something sparks my curiosity, I'll probably try to build it. You can find more of me [here](https://ivuia.github.io/)
 
-# Lore
-I first started coding in 2021, as a self-taught kid. Back then, I used to make "optimization tools" for competitive players in games like Fortnite and Valorant, trying to improve latency and maximize 1% lows.
-It was kind of a slop back then, but it somehow worked and, more importantly, got me into coding.
-
-My passion is building projects for the community, making things easier and more accessible for everyone, like [PT-BR Aidoku Sources](https://github.com/ivuia/aidoku-pt-br-sources), which brings more content to Brazilian Portuguese speakers.
-
 ## What I'm Working On ☕
 
 - **[Remilia](https://github.com/blazerTweaks/Remilia).** A privacy-focused browser based on LibreWolf. I'm exploring browser internals, custom builds, privacy protections, and creating an experience of my own.
