@@ -3,7 +3,6 @@
 ## about me
 
 * 19 
-* working with system tweaks since 2021, initially focusing on kernel optimization and bios/uefi configuration
 * currently focused on systems programming, rust, browser internals and bebassembly
 * I play [osu!](https://osu.ppy.sh/users/24636329)
 
