@@ -26,7 +26,7 @@ I'm always experimenting with something new, so this list is bound to change.
 - I love coffee 
 - **Angel Beats** is my favorite anime 
 - I play [osu!](https://osu.ppy.sh/users/24636329)
-- Puzzle game enthusiast
+- Puzzle enthusiast
 
 ---
 
