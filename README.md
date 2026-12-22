@@ -8,7 +8,7 @@
 
 ## technologies
 
-* languages: `javaScript`, `html`, `css`, `sql`, `rust`, `python`, `typeScript`
+* languages: `javaScript`, `html`, `css`, `sql`, `rust`, `python`, `typeScript`, `swift`
 * tools & technologies: `git`, `node.js`, `prisma`, `sqlite`, `docker`.
 * infrastructure and embedded: `gitHub actions`, `docker`, `wsl`, 
 * currently exploring: browser development, software architecture, databases, privacy-focused technologies, and reverse engineering.
